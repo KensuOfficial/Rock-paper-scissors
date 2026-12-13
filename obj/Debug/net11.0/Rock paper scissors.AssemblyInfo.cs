@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Rock paper scissors")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7693a0f2399b82eb224d8726eec8fd6011041d58")]
 [assembly: System.Reflection.AssemblyProductAttribute("Rock paper scissors")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Rock paper scissors")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
